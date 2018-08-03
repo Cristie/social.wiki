@@ -1,4 +1,6 @@
 Welcome to the https://github.com/Cristie/social[social] Wiki.
 
+https://guides.github.com/activities/socialize/[Be Social]
+
 
 Copyright(c) Christine Sindelar. All Rights Reserved.
